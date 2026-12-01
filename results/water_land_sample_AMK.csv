@@ -1,0 +1,201 @@
+img,j,size_px,at_edge,neighbours,missed_frcnn,missed_y800,missed_y1280,size_group,crowding,group
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_032.tif,7,13.490737563232042,False,3,True,True,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_031.tif,28,25.612496949731394,False,5,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,14,23.916521486202797,False,6,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_023.tif,32,24.392621835300936,False,1,False,True,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_076.tif,21,21.02379604162864,False,5,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_045.tif,10,24.535688292770594,False,6,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,20,17.944358444926362,False,1,True,True,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_021.tif,7,24.372115213907882,False,0,False,False,False,"(24.331, 26.833]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_062.tif,4,23.664319132398465,False,2,True,False,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_092.tif,35,24.372115213907882,False,6,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_071.tif,1,26.514147167125703,False,1,False,True,True,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,38,21.494185260204677,False,8,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,19,24.454038521274967,False,1,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,34,27.83882181415011,False,4,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_034.tif,2,26.153393661244042,False,1,False,True,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_075.tif,2,20.784609690826528,False,2,True,True,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_020.tif,1,23.49468024894146,False,5,True,False,True,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_001.tif,5,25.80697580112788,False,2,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_103.tif,0,28.24889378365107,False,0,True,True,True,"(26.833, 39.825]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_022.tif,3,26.153393661244042,False,1,False,True,True,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_017.tif,12,26.229754097208,False,2,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,26,23.065125189341593,False,10,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,34,24.919871588754223,False,1,False,True,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_087.tif,4,20.0,True,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_004.tif,22,30.397368307141328,False,4,True,False,False,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_090.tif,25,25.099800796022265,False,2,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_042.tif,5,25.298221281347036,False,1,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,16,19.8997487421324,False,7,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_090.tif,26,18.65475810617763,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_036.tif,4,29.8496231131986,False,2,False,True,False,"(26.833, 39.825]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_034.tif,5,22.271057451320086,False,0,True,False,False,"(22.249, 24.331]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_065.tif,7,21.817424229271428,False,1,False,True,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_055.tif,3,22.271057451320086,False,6,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_092.tif,13,24.677925358506133,False,9,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_014.tif,2,24.919871588754223,False,1,True,False,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,22,16.97056274847714,False,10,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_093.tif,29,27.2213151776324,False,0,False,False,False,"(26.833, 39.825]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_074.tif,18,19.44222209522358,False,3,True,False,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_104.tif,0,24.372115213907882,False,2,True,False,True,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_009.tif,63,24.372115213907882,False,3,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_042.tif,2,28.284271247461902,False,3,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_003.tif,0,19.078784028338912,False,0,True,False,True,"(13.49, 22.249]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,38,21.213203435596427,False,1,True,False,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_028.tif,19,23.323807579381203,True,1,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_068.tif,1,32.863353450309965,False,0,False,False,False,"(26.833, 39.825]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,26,21.166010488516726,False,4,True,False,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,44,19.235384061671343,False,14,False,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,39,22.58317958127243,False,3,True,True,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_003.tif,8,20.396078054371138,False,3,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_005.tif,19,22.44994432064365,False,3,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,6,20.71231517720798,False,5,False,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,8,24.08318915758459,False,4,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_016.tif,14,24.041630560342615,False,4,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_080.tif,3,29.79932885150268,False,3,False,True,False,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_054.tif,10,16.1245154965971,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_068.tif,23,24.0,False,3,False,True,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_060.tif,1,21.563858652847824,True,2,False,True,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,8,18.734993995195193,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,0,21.213203435596427,False,0,True,True,True,"(13.49, 22.249]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_041.tif,3,23.62202362203543,False,2,False,True,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,14,24.331050121192877,False,2,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_021.tif,11,19.28730152198591,False,5,True,True,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_093.tif,21,26.267851073127396,False,5,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,14,25.80697580112788,False,8,True,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_073.tif,6,21.447610589527216,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_015.tif,9,25.41653005427767,False,0,False,True,True,"(24.331, 26.833]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_074.tif,10,18.76166303929372,False,2,False,True,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_050.tif,1,22.44994432064365,False,2,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_004.tif,1,19.078784028338912,False,1,True,False,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,36,22.22611077089287,False,9,False,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,37,31.464265445104548,False,2,False,False,True,"(26.833, 39.825]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_032.tif,16,26.94438717061496,False,0,True,False,False,"(26.833, 39.825]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,2,21.908902300206645,True,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_021.tif,41,26.153393661244042,False,1,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_054.tif,1,22.9128784747792,False,2,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,1,25.45584412271571,False,5,True,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_090.tif,12,22.80350850198276,False,0,False,False,False,"(22.249, 24.331]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,8,20.12461179749811,False,7,True,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_071.tif,10,26.38181191654584,False,1,False,True,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_009.tif,61,21.447610589527216,False,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_051.tif,22,27.964262908219126,False,5,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_028.tif,2,23.979157616563597,True,1,True,False,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_071.tif,7,22.360679774997898,False,1,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_008.tif,0,23.2379000772445,False,0,False,False,False,"(22.249, 24.331]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_092.tif,34,20.615528128088304,False,6,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_045.tif,20,24.392621835300936,False,8,True,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_018.tif,3,21.563858652847824,False,4,True,False,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_014.tif,3,19.493588689617926,False,1,True,False,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_016.tif,6,23.664319132398465,False,5,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_089.tif,19,27.874719729532707,False,7,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_090.tif,23,26.551836094703507,False,2,True,False,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,13,26.514147167125703,False,2,False,True,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_051.tif,23,18.57417562100671,False,5,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_100.tif,0,22.64950330581225,False,1,False,True,True,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_063.tif,0,23.065125189341593,False,3,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_023.tif,36,29.393876913398138,False,1,False,False,False,"(26.833, 39.825]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_090.tif,16,26.0,False,2,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_062.tif,2,21.817424229271428,True,2,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,71,27.568097504180443,False,6,False,True,True,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_021.tif,8,21.166010488516726,False,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_044.tif,0,21.213203435596427,True,0,False,False,False,"(13.49, 22.249]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,45,24.0,False,3,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,48,27.2213151776324,False,12,True,True,False,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,8,17.233687939614086,False,1,True,True,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_068.tif,20,27.712812921102035,False,1,True,False,False,"(26.833, 39.825]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_021.tif,20,23.0,False,0,False,False,False,"(22.249, 24.331]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_052.tif,12,22.44994432064365,False,3,False,True,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_100.tif,18,20.12461179749811,False,1,True,True,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_051.tif,28,24.372115213907882,False,3,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_066.tif,2,25.03996805109783,False,2,False,True,True,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_037.tif,12,24.186773244895647,False,1,True,True,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_028.tif,12,22.135943621178654,False,1,True,True,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_061.tif,0,17.60681686165901,False,1,True,True,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_003.tif,14,22.135943621178654,True,3,True,False,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_104.tif,3,20.396078054371138,False,2,True,False,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,49,28.24889378365107,False,4,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_092.tif,32,28.24889378365107,False,7,False,True,False,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_004.tif,2,19.595917942265423,False,3,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_093.tif,13,22.956480566497994,False,2,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_074.tif,13,19.364916731037084,False,2,True,True,True,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,55,19.748417658131498,False,9,True,False,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_067.tif,4,25.079872407968907,False,2,True,False,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_047.tif,11,21.563858652847824,False,2,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_007.tif,7,26.153393661244042,False,5,True,True,False,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,1,23.664319132398465,False,3,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_016.tif,9,28.24889378365107,False,5,True,False,False,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_037.tif,8,29.29163703175362,False,1,True,True,True,"(26.833, 39.825]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_087.tif,14,23.323807579381203,False,5,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_091.tif,9,27.27636339397171,False,5,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_098.tif,1,21.817424229271428,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,48,23.664319132398465,False,9,True,True,True,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_005.tif,2,22.956480566497994,False,3,True,False,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,15,22.58317958127243,False,2,True,False,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,7,18.734993995195193,False,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_092.tif,38,27.349588662354687,False,6,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_076.tif,24,20.346989949375804,True,3,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,2,24.331050121192877,False,2,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,60,31.080540535840107,False,6,True,True,False,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_057.tif,2,23.874672772626646,False,2,False,False,False,"(22.249, 24.331]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_101.tif,5,26.49528259898354,False,3,True,True,False,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_090.tif,11,24.73863375370596,False,1,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_003.tif,1,19.974984355438178,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_071.tif,11,26.514147167125703,False,1,True,False,False,"(24.331, 26.833]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,49,23.874672772626646,False,12,True,True,True,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,37,20.199009876724155,False,3,True,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_055.tif,0,26.457513110645905,False,3,False,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,23,24.49489742783178,False,0,False,False,False,"(24.331, 26.833]",alone,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_023.tif,20,23.68543856465402,False,3,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_020.tif,22,16.431676725154983,False,4,False,True,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,3,23.323807579381203,False,6,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_074.tif,1,18.384776310850235,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_031.tif,15,23.874672772626646,False,7,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_019.tif,11,20.615528128088304,False,2,True,False,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,64,22.9128784747792,False,9,True,True,True,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_047.tif,12,28.77498913987632,False,1,False,False,False,"(26.833, 39.825]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_009.tif,33,30.0,False,1,True,True,True,"(26.833, 39.825]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_020.tif,23,20.615528128088304,False,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_075.tif,10,21.42428528562855,False,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_068.tif,5,25.03996805109783,False,3,True,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_032.tif,1,23.323807579381203,False,0,True,False,True,"(22.249, 24.331]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_025.tif,1,27.83882181415011,False,3,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_089.tif,20,23.065125189341593,False,4,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_023.tif,17,23.558437978779494,False,3,False,True,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,59,25.099800796022265,False,5,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,5,25.03996805109783,False,4,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_071.tif,13,18.973665961010276,True,2,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_046.tif,4,22.135943621178654,False,2,False,True,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,13,27.568097504180443,False,9,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_089.tif,26,18.33030277982336,True,4,False,False,False,"(13.49, 22.249]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_088.tif,39,27.49545416973504,False,2,False,False,False,"(26.833, 39.825]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_016.tif,19,22.9128784747792,False,0,True,False,False,"(22.249, 24.331]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,36,24.79919353527449,False,8,False,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_074.tif,26,22.80350850198276,False,2,True,False,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,29,25.099800796022265,False,10,True,True,True,"(24.331, 26.833]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_029.tif,63,24.08318915758459,False,5,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_092.tif,2,15.874507866387544,False,1,False,False,False,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_028.tif,8,23.323807579381203,False,3,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,67,28.77498913987632,False,7,False,True,True,"(26.833, 39.825]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,14,23.366642891095847,False,2,False,True,False,"(22.249, 24.331]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_009.tif,11,16.431676725154983,False,7,True,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,34,25.298221281347036,False,8,False,False,False,"(24.331, 26.833]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_045.tif,13,22.956480566497994,False,9,True,True,True,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_051.tif,20,23.2379000772445,False,6,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_068.tif,11,25.079872407968907,False,1,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_058.tif,10,30.0,False,5,False,False,False,"(26.833, 39.825]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_002.tif,33,17.549928774784245,False,7,True,True,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_102.tif,9,24.49489742783178,False,0,True,False,False,"(24.331, 26.833]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_100.tif,17,27.129319932501073,False,1,False,False,False,"(26.833, 39.825]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_040.tif,54,20.97617696340303,False,8,True,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_041.tif,5,30.822070014844883,False,1,True,True,True,"(26.833, 39.825]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_039.tif,10,23.643180835073778,False,5,True,False,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,7,22.80350850198276,False,3,True,False,False,"(22.249, 24.331]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_037.tif,4,20.493901531919196,False,1,True,False,False,"(13.49, 22.249]",1-2 nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_080.tif,1,22.24859546128699,False,3,False,True,False,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_019.tif,5,26.40075756488817,False,2,False,False,False,"(24.331, 26.833]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_033.tif,0,25.514701644346147,False,0,True,True,True,"(24.331, 26.833]",alone,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_087.tif,17,22.64950330581225,False,5,False,False,False,"(22.249, 24.331]",3+ nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_012.tif,9,21.540659228538015,False,2,False,False,True,"(13.49, 22.249]",1-2 nearby,found
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_086.tif,17,22.24859546128699,False,3,True,True,True,"(13.49, 22.249]",3+ nearby,missed
+/content/work/seals_yolo/images/2010_08_19/seal_20100819_058.tif,16,21.817424229271428,False,4,False,False,False,"(13.49, 22.249]",3+ nearby,found

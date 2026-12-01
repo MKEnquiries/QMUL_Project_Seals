@@ -1,0 +1,14 @@
+# Data and model weights (too large for GitHub; dataset is available via its DOI)
+*.tif
+*.xml
+*.pt
+*.pth
+*.cache
+seals_fyp/
+work/
+runs/
+
+# Python / notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,4 @@
+crowding,missed_frcnn,missed_y800,missed_y1280,n_seals
+alone,0.233,0.194,0.15,180
+1-2 nearby,0.161,0.142,0.117,565
+3+ nearby,0.17,0.173,0.136,848
